@@ -2,4 +2,4 @@
 -r requirements.txt
 
 pytest>=9.2.0                  # the model is mocked in every test
-ruff>=0.17.3                   # linter; config lives in pyproject.toml
+ruff>=0.17.6                   # linter; config lives in pyproject.toml
